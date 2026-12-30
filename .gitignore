@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.ppt_build_tmp/
+qa_out/

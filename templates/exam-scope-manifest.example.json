@@ -1,0 +1,35 @@
+{
+  "course_name": "Example Engineering Course",
+  "instructors": ["Instructor A", "Instructor B"],
+  "exam": {
+    "grading": "30% coursework + 70% closed-book final",
+    "duration_minutes": 120,
+    "paper_format": "Two full pages (single double-sided sheet)",
+    "formulas_provided": false,
+    "require_symbol_definitions": true,
+    "complex_unit_conversions": false,
+    "question_types": [
+      "terminology (mixed English abbreviations & Chinese terms; define meaning + function)",
+      "short answer (3-5 concise points, one core topic per item)",
+      "calculation (core formulas, clean arithmetic, show network/diagram where applicable)",
+      "process cross-section flowchart (hand-drawn with ruler; label materials & functions)"
+    ]
+  },
+  "chapter_weights_by_lecture_minutes": [
+    {"chapter": "Ch03", "title": "Core Topic A", "minutes": 35.0, "priority": "high"},
+    {"chapter": "Ch04", "title": "Calculation Core", "minutes": 10.0, "priority": "calculation_core"}
+  ],
+  "explicit_exclusions": [
+    {"topic": "Skipped sub-formula", "evidence": "Front-row stereo audio MM:SS-MM:SS", "note_location": "Corresponding topic slide footer only"}
+  ],
+  "past_exam_recall": {
+    "short_answer": ["Topic 1", "Topic 2"],
+    "flowcharts": ["Process A", "Process B", "Process C"],
+    "calculations": ["Formula 1", "Formula 2", "Formula 3"]
+  },
+  "source_tiers": {
+    "tier_1_authoritative": ["01_slides/", "front_row_stereo_audio.m4a"],
+    "tier_2_corroboration": ["back_row_mono_audio.m4a", "classroom_photos/"],
+    "tier_3_reference_only": ["classmate_notes.pdf"]
+  }
+}
